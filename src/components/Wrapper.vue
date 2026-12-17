@@ -8,7 +8,7 @@
                 title="Wpisz nazwę użytkownika repo"
             />
         </div>
-        <Repos :errorInfo="errorInfo" :fetching.sync="fetching" :repos="repos"/>
+        <Repos :errorInfo="errorInfo" :fetching="fetching" :repos="repos"/>
     </div>
 </template>
 

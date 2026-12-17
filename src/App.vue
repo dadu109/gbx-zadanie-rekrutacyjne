@@ -1,8 +1,6 @@
 <template>
-  <div id="app">
-    <Navbar />
-    <Wrapper  />
-  </div>
+  <Navbar />
+  <Wrapper />
 </template>
 
 <script>
